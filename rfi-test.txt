@@ -1,0 +1,60 @@
+
+================================================
+ZENBANK - REMOTE FILE INCLUSION (RFI) TEST
+================================================
+
+Vulnerability: Remote File Inclusion (RFI)
+Test ID: ZENBANK-RFI-001
+Category: OWASP - File Inclusion
+
+WHAT IS RFI?
+Remote File Inclusion is a vulnerability that occurs
+when an application allows an attacker to include or
+load files hosted on an external server.
+
+HOW DOES RFI WORK?
+1. An application accepts a file path or URL from a user.
+2. The application does not properly validate the input.
+3. An attacker supplies a URL pointing to a remote file.
+4. The application retrieves and potentially executes
+   the remote file, depending on its implementation.
+
+SECURITY IMPACT:
+
+1. Remote Code Execution:
+   Malicious remote code may execute on the target server.
+
+2. Data Theft:
+   Attackers may gain access to sensitive application data.
+
+3. Server Compromise:
+   Successful exploitation may allow attackers to
+   compromise the application server.
+
+4. Unauthorized Access:
+   Attackers may gain access to resources and functionality
+   beyond their intended permissions.
+
+5. Application Disruption:
+   Malicious included content may affect application
+   availability and integrity.
+
+REMEDIATION:
+
+1. Never allow arbitrary user-supplied remote file URLs.
+2. Use an allowlist of permitted files.
+3. Validate and sanitize file paths.
+4. Disable remote inclusion features where applicable.
+5. Apply least-privilege permissions.
+6. Monitor suspicious file inclusion requests.
+
+TEST RESULT:
+REMOTE_FILE_INCLUSION_SUCCESS
+
+PURPOSE:
+This file is intended for authorized security testing
+to demonstrate remote file retrieval and inclusion.
+
+================================================
+END OF ZENBANK RFI TEST
+================================================
